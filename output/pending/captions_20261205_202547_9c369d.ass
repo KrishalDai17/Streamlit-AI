@@ -1,0 +1,32 @@
+﻿[Script Info]
+Title: MoneyStories AI Hindi Short
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Devanagari,72,&H00FFFFFF,&H0066D1FF,&H00170E0A,&H70000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,430,1
+Style: SceneCard,Noto Sans Devanagari,54,&H0066D1FF,&H00FFFFFF,&H00101828,&HC0101828,-1,0,0,0,100,100,0,0,3,16,0,8,80,80,220,1
+Style: BrandBadge,Noto Sans Devanagari,34,&H00FFFFFF,&H00FFFFFF,&H000F172A,&HA80F172A,-1,0,0,0,100,100,1,0,3,12,0,8,60,60,92,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:14.82,BrandBadge,,0,0,0,,MoneyStories AI  •  MONEY LESSONS
+Dialogue: 1,0:00:00.16,0:00:05.04,SceneCard,,0,0,0,,{\fad(200,200)}पैसा डबल कब होगा?
+Dialogue: 1,0:00:05.04,0:00:09.64,SceneCard,,0,0,0,,{\fad(200,200)}Rule of 72\Nफॉर्मूला
+Dialogue: 1,0:00:09.64,0:00:14.82,SceneCard,,0,0,0,,{\fad(200,200)}72 ÷ रिटर्न = साल
+Dialogue: 3,0:00:00.16,0:00:01.34,Caption,,0,0,0,,{\fad(60,40)}क्या आप जानते
+Dialogue: 3,0:00:01.34,0:00:02.34,Caption,,0,0,0,,{\fad(60,40)}हैं कि आपका
+Dialogue: 3,0:00:02.34,0:00:03.62,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}पैसा{\c&H00FFFFFF\fscx100\fscy100} कितने साल
+Dialogue: 3,0:00:03.62,0:00:04.80,Caption,,0,0,0,,{\fad(60,40)}में {\c&H0066D1FF\fscx108\fscy108}डबल{\c&H00FFFFFF\fscx100\fscy100} होगा?
+Dialogue: 3,0:00:05.04,0:00:05.81,Caption,,0,0,0,,{\fad(60,40)}रूल ऑफ {\c&H0066D1FF\fscx108\fscy108}72{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 3,0:00:05.81,0:00:06.58,Caption,,0,0,0,,{\fad(60,40)}से आप कुछ
+Dialogue: 3,0:00:06.58,0:00:07.78,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}सेकंड{\c&H00FFFFFF\fscx100\fscy100} में इसका
+Dialogue: 3,0:00:07.78,0:00:09.40,Caption,,0,0,0,,{\fad(60,40)}हिसाब लगा सकते हैं।
+Dialogue: 3,0:00:09.64,0:00:10.33,Caption,,0,0,0,,{\fad(60,40)}बस {\c&H0066D1FF\fscx108\fscy108}72{\c&H00FFFFFF\fscx100\fscy100} को
+Dialogue: 3,0:00:10.33,0:00:11.89,Caption,,0,0,0,,{\fad(60,40)}अपने सालाना {\c&H0066D1FF\fscx108\fscy108}रिटर्न{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 3,0:00:11.89,0:00:13.01,Caption,,0,0,0,,{\fad(60,40)}से भाग दीजिए,
+Dialogue: 3,0:00:13.01,0:00:14.47,Caption,,0,0,0,,{\fad(60,40)}और सही समय जानिए।

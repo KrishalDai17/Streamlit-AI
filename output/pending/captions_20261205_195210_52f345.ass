@@ -1,0 +1,65 @@
+﻿[Script Info]
+Title: MoneyStories AI Hindi Short
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Noto Sans Devanagari,72,&H00FFFFFF,&H0066D1FF,&H00170E0A,&H70000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,430,1
+Style: SceneCard,Noto Sans Devanagari,54,&H0066D1FF,&H00FFFFFF,&H00101828,&HC0101828,-1,0,0,0,100,100,0,0,3,16,0,8,80,80,220,1
+Style: BrandBadge,Noto Sans Devanagari,34,&H00FFFFFF,&H00FFFFFF,&H000F172A,&HA80F172A,-1,0,0,0,100,100,1,0,3,12,0,8,60,60,92,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:00.35,BrandBadge,,0,0,0,,MoneyStories AI  •  MONEY LESSONS
+Dialogue: 1,0:00:00.16,0:00:19.82,SceneCard,,0,0,0,,{\fad(200,200)}आर्थिक सुरक्षा
+Dialogue: 1,0:00:19.82,0:00:39.79,SceneCard,,0,0,0,,{\fad(200,200)}तैयार रहें
+Dialogue: 1,0:00:39.79,0:01:00.35,SceneCard,,0,0,0,,{\fad(200,200)}सुरक्षित रास्ता
+Dialogue: 3,0:00:00.16,0:00:00.83,Caption,,0,0,0,,{\fad(60,40)}आज हम बात
+Dialogue: 3,0:00:00.83,0:00:01.88,Caption,,0,0,0,,{\fad(60,40)}करेंगे एक बहुत
+Dialogue: 3,0:00:01.88,0:00:02.92,Caption,,0,0,0,,{\fad(60,40)}ही ज़रूरी चीज़
+Dialogue: 3,0:00:02.92,0:00:03.97,Caption,,0,0,0,,{\fad(60,40)}की - {\c&H0066D1FF\fscx108\fscy108}आपातकालीन{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 3,0:00:03.97,0:00:05.46,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}निधि,{\c&H00FFFFFF\fscx100\fscy100} जिसे ‘नियंत्रण
+Dialogue: 3,0:00:05.46,0:00:06.81,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}निधि’{\c&H00FFFFFF\fscx100\fscy100} भी कहते हैं।
+Dialogue: 3,0:00:06.95,0:00:08.38,Caption,,0,0,0,,{\fad(60,40)}ये आपके वित्तीय
+Dialogue: 3,0:00:08.38,0:00:09.72,Caption,,0,0,0,,{\fad(60,40)}सुरक्षा कवच की
+Dialogue: 3,0:00:09.72,0:00:10.38,Caption,,0,0,0,,{\fad(60,40)}तरह है।
+Dialogue: 3,0:00:10.52,0:00:12.35,Caption,,0,0,0,,{\fad(60,40)}ये आपको अप्रत्याशित
+Dialogue: 3,0:00:12.35,0:00:14.17,Caption,,0,0,0,,{\fad(60,40)}खर्चों से बचाती है।
+Dialogue: 3,0:00:14.31,0:00:15.79,Caption,,0,0,0,,{\fad(60,40)}सोचिए, अगर अचानक
+Dialogue: 3,0:00:15.79,0:00:16.99,Caption,,0,0,0,,{\fad(60,40)}नौकरी चली जाए
+Dialogue: 3,0:00:16.99,0:00:18.19,Caption,,0,0,0,,{\fad(60,40)}या कोई मेडिकल
+Dialogue: 3,0:00:18.19,0:00:19.58,Caption,,0,0,0,,{\fad(60,40)}इमरजेंसी हो तो?
+Dialogue: 3,0:00:19.82,0:00:21.01,Caption,,0,0,0,,{\fad(60,40)}लगभग {\c&H0066D1FF\fscx108\fscy108}55{\c&H00FFFFFF\fscx100\fscy100} प्रतिशत
+Dialogue: 3,0:00:21.01,0:00:22.44,Caption,,0,0,0,,{\fad(60,40)}अमेरिकी वयस्कों के
+Dialogue: 3,0:00:22.44,0:00:23.56,Caption,,0,0,0,,{\fad(60,40)}पास तीन महीनों
+Dialogue: 3,0:00:23.56,0:00:24.51,Caption,,0,0,0,,{\fad(60,40)}के खर्चों को
+Dialogue: 3,0:00:24.51,0:00:25.39,Caption,,0,0,0,,{\fad(60,40)}कवर करने के
+Dialogue: 3,0:00:25.39,0:00:27.14,Caption,,0,0,0,,{\fad(60,40)}लिए पर्याप्त पैसे हैं।
+Dialogue: 3,0:00:27.28,0:00:28.81,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}63{\c&H00FFFFFF\fscx100\fscy100} प्रतिशत लोगों
+Dialogue: 3,0:00:28.81,0:00:29.77,Caption,,0,0,0,,{\fad(60,40)}के पास {\c&H0066D1FF\fscx108\fscy108}400{\c&H00FFFFFF\fscx100\fscy100}
+Dialogue: 3,0:00:29.77,0:00:30.93,Caption,,0,0,0,,{\fad(60,40)}{\c&H0066D1FF\fscx108\fscy108}डॉलर{\c&H00FFFFFF\fscx100\fscy100} की आपात
+Dialogue: 3,0:00:30.93,0:00:32.18,Caption,,0,0,0,,{\fad(60,40)}स्थिति के लिए
+Dialogue: 3,0:00:32.18,0:00:33.23,Caption,,0,0,0,,{\fad(60,40)}भी नकदी है।
+Dialogue: 3,0:00:33.37,0:00:34.65,Caption,,0,0,0,,{\fad(60,40)}ये आंकड़े बताते
+Dialogue: 3,0:00:34.65,0:00:35.67,Caption,,0,0,0,,{\fad(60,40)}हैं कि कितने
+Dialogue: 3,0:00:35.67,0:00:36.87,Caption,,0,0,0,,{\fad(60,40)}लोग तैयार हैं।
+Dialogue: 3,0:00:37.01,0:00:38.49,Caption,,0,0,0,,{\fad(60,40)}लेकिन, क्या आप
+Dialogue: 3,0:00:38.49,0:00:39.55,Caption,,0,0,0,,{\fad(60,40)}तैयार हैं?
+Dialogue: 3,0:00:39.79,0:00:41.26,Caption,,0,0,0,,{\fad(60,40)}एक {\c&H0066D1FF\fscx108\fscy108}आपातकालीन{\c&H00FFFFFF\fscx100\fscy100} निधि
+Dialogue: 3,0:00:41.26,0:00:42.04,Caption,,0,0,0,,{\fad(60,40)}में कम से
+Dialogue: 3,0:00:42.04,0:00:42.81,Caption,,0,0,0,,{\fad(60,40)}कम तीन से
+Dialogue: 3,0:00:42.81,0:00:43.76,Caption,,0,0,0,,{\fad(60,40)}छह महीने के
+Dialogue: 3,0:00:43.76,0:00:45.66,Caption,,0,0,0,,{\fad(60,40)}खर्चों का लक्ष्य रखें।
+Dialogue: 3,0:00:45.80,0:00:47.05,Caption,,0,0,0,,{\fad(60,40)}ये आपको नौकरी
+Dialogue: 3,0:00:47.05,0:00:48.68,Caption,,0,0,0,,{\fad(60,40)}छूटना, मेडिकल बिल
+Dialogue: 3,0:00:48.68,0:00:50.02,Caption,,0,0,0,,{\fad(60,40)}या यात्रा जैसी
+Dialogue: 3,0:00:50.02,0:00:52.03,Caption,,0,0,0,,{\fad(60,40)}अप्रत्याशित घटनाओं से
+Dialogue: 3,0:00:52.03,0:00:54.05,Caption,,0,0,0,,{\fad(60,40)}निपटने में मदद करेगा।
+Dialogue: 3,0:00:54.19,0:00:54.99,Caption,,0,0,0,,{\fad(60,40)}यह एक तरह
+Dialogue: 3,0:00:54.99,0:00:57.15,Caption,,0,0,0,,{\fad(60,40)}का ‘सुरक्षित रास्ता’ है।
+Dialogue: 3,0:00:57.29,0:00:58.31,Caption,,0,0,0,,{\fad(60,40)}इससे आप कर्ज
+Dialogue: 3,0:00:58.31,0:01:00.00,Caption,,0,0,0,,{\fad(60,40)}में डूबने से बचेंगे।
